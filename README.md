@@ -15,6 +15,13 @@ It includes the following tools:
 | iverilog | Simulation / testbenches |
 | GNU riscv64 | GCC cross compiler for pivorv32 soft-core|
 
+#### Pre-requisites
+Download the Gowin EDA tools from Gowin, these are behind a login wall at the time of writing, put these in the same folder as `build.sh` and ensure that
+the name in the DockerFile is the same as the download.  Eg: `ARG GOWIN_EDA=./Gowin_V1.9.11.03_Education_Linux.tar.gz`
+
+This is copied into the docker image and extracted during the build process.
+
+
 #### Building The Image
 
 Run ```./build.sh``` to build the image.  
