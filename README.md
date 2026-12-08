@@ -27,3 +27,6 @@ This is copied into the docker image and extracted during the build process.
 Run ```./build.sh``` to build the image.  
 
 If you get a 404 error from any downloads then likely the target filename (usually release version number) has changed.  Check for an updated release.
+
+#### DevContainer
+There is a devcontainer.json file in the repo for use with VS Code, see the VS Code online help for details of how to use this.  The devcontainer will ensure all the correct tools and extensions are available for the project and installs an OS which is usable by the Gowin EDA tools.
