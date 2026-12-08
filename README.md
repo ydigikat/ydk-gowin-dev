@@ -11,7 +11,7 @@ It includes the following tools:
 | Gowin EDA | FPGA development |
 | OpenFPGALoader | Flashing / Programming devices |
 | slang | LSP (language support) and linting |
-| verilator | SystemVerilog code formatting (not LSP) |
+| verible | SystemVerilog code formatting (not LSP) |
 | iverilog | Simulation / testbenches |
 | xPack GCC riscv64 | GCC cross compiler for pivorv32 soft-core|
 
