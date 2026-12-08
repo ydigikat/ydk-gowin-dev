@@ -13,7 +13,7 @@ It includes the following tools:
 | slang | LSP (language support) and linting |
 | verilator | SystemVerilog code formatting (not LSP) |
 | iverilog | Simulation / testbenches |
-| GNU riscv64 | GCC cross compiler for pivorv32 soft-core|
+| xPack GCC riscv64 | GCC cross compiler for pivorv32 soft-core|
 
 #### Pre-requisites
 Download the Gowin EDA tools from Gowin, these are behind a login wall at the time of writing, put these in the same folder as `build.sh` and ensure that
